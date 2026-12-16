@@ -1,0 +1,1284 @@
+
+/* =================================
+   KRISTINA KAFLE - PORTFOLIO
+   Main CSS Stylesheet
+================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #20384c;
+    --accent: #a77b55;
+    --text: #18212b;
+    --muted: #65717d;
+    --light: #f5f7f8;
+    --white: #ffffff;
+    --border: #e3e7eb;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+html {
+    scroll-padding-top: 85px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+    height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4e5a66;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 620px;
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+
+    padding: 70px 0;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 76px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    color: #354451;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 570px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    padding: 13px 22px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #35536c;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn-secondary:hover {
+    color: var(--accent);
+}
+
+.hero-info {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.hero-info span:first-child {
+    color: #548367;
+}
+
+
+/* 4. PROFILE IMAGE */
+
+.hero-image {
+    width: 100%;
+    max-width: 390px;
+    justify-self: end;
+}
+
+.image-frame {
+    padding: 12px 12px 15px;
+    background: #e8ecee;
+    transform: rotate(1deg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.09);
+}
+
+.image-frame img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* 5. QUICK INFORMATION */
+
+.quick-info {
+    background: var(--light);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+
+    padding: 28px 5%;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 1fr;
+    gap: 30px;
+}
+
+.quick-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.quick-info span {
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.quick-info h3 {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* 6. GENERAL SECTIONS */
+
+.section {
+    padding: 100px 5%;
+}
+
+.section-light {
+    background: var(--light);
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2,
+.contact-content h2,
+.cv-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.section-heading h2 span,
+.contact-content h2 span,
+.cv-box h2 span {
+    color: var(--accent);
+}
+
+
+/* 7. ABOUT SECTION */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+}
+
+.about-intro h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+/* 8. RESEARCH INTERESTS */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.research-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 28px 22px;
+    min-height: 260px;
+    transition: 0.3s;
+}
+
+.research-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.research-card span {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.research-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 25px 0 12px;
+}
+
+.research-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* 9. PUBLICATIONS */
+
+.publication-box {
+    max-width: 850px;
+    padding: 40px;
+    background: #fbfcfc;
+    border: 1px solid var(--border);
+}
+
+.publication-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.publication-box p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* 10. PROJECTS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    padding: 28px;
+    background: white;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.project-category {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+.project-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.project-card > p:not(.project-category) {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.tags span,
+.skill-tags span {
+    border: 1px solid var(--border);
+    padding: 5px 10px;
+    font-size: 10px;
+    color: #586572;
+}
+
+
+/* 11. EXPERIENCE AND EDUCATION */
+
+.timeline {
+    max-width: 900px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid var(--border);
+}
+
+.timeline-date {
+    font-size: 11px;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.timeline-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+.timeline-item h4 {
+    font-size: 13px;
+    margin: 5px 0 12px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* 12. SKILLS */
+
+.skills-content {
+    display: grid;
+    gap: 30px;
+    max-width: 850px;
+}
+
+.skills-content h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    background: white;
+    padding: 8px 15px;
+}
+
+
+/* 13. CV SECTION */
+
+.cv-box {
+    background: var(--primary);
+    color: white;
+    padding: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cv-box > div > p:first-child {
+    color: #d5b99f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.cv-box h2 span {
+    color: #d5b99f;
+}
+
+.cv-box > div > p:last-child {
+    color: #d1d9df;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.cv-button {
+    background: white;
+    color: var(--primary);
+    padding: 13px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.cv-button:hover {
+    background: #e9edef;
+}
+
+
+/* 14. CONTACT SECTION */
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.contact-content > div:first-child > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-links a {
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    color: var(--accent);
+    padding-left: 5px;
+}
+
+
+/* 15. FOOTER */
+
+footer {
+    background: #172a3a;
+    color: white;
+    padding: 25px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p,
+footer a {
+    font-size: 11px;
+    color: #cbd3d9;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+/* 16. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .research-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content {
+        gap: 35px;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .hero-info {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero-image {
+        max-width: 330px;
+        justify-self: center;
+    }
+
+    .image-frame img {
+        height: 400px;
+    }
+
+    .quick-info {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .section {
+        padding: 70px 5%;
+    }
+
+    .section-heading h2,
+    .contact-content h2 {
+        font-size: 34px;
+    }
+
+    .about-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .research-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .research-card {
+        padding: 20px 15px;
+    }
+
+    .research-card h3 {
+        font-size: 18px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .cv-box {
+        padding: 30px 22px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* Download CV button */
+.btn-outline {
+    display: inline-block;
+    padding: 14px 24px;
+    border: 1px solid #203747;
+    color: #203747;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-outline:hover {
+    background-color: #203747;
+    color: white;
+}
+
+/* CV Section */
+.cv-box {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #f8f7f5;
+    border-radius: 5px;
+}
+
+.cv-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.cv-box p {
+    color: #68717a;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile button layout */
+@media (max-width: 768px) {
+    .hero-buttons {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+
+/* =================================
+   RESPONSIVE WEBSITE DESIGN
+================================= */
+
+/* General responsive settings */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+/* Large desktop screens */
+@media (min-width: 1400px) {
+
+    .navbar,
+    .hero,
+    .section {
+        max-width: 1400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero {
+        padding: 90px 70px;
+    }
+
+    .hero h1 {
+        font-size: clamp(60px, 5vw, 82px);
+    }
+
+    .hero-image img {
+        max-width: 480px;
+    }
+}
+
+/* Laptop screens */
+@media (min-width: 769px) and (max-width: 1399px) {
+
+    .navbar {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero {
+        padding: 70px 5%;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 5vw, 68px);
+    }
+
+    .hero h2 {
+        font-size: clamp(20px, 2vw, 25px);
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+/* Tablet screens */
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+        padding: 55px 5%;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 6vw, 58px);
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .research-grid,
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        padding: 16px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 0;
+        background: #ffffff;
+        z-index: 1000;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 6%;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 10vw, 55px);
+        line-height: 1.15;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .hero-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 75%;
+        max-width: 320px;
+        height: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-info {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .research-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .skills-content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-box {
+        padding: 40px 20px;
+    }
+
+    .cv-box h2 {
+        font-size: 30px;
+    }
+
+    .footer {
+        padding: 25px 6%;
+        text-align: center;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .hero {
+        padding: 35px 5%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 85%;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .research-card,
+    .project-card {
+        padding: 22px;
+    }
+
+    .timeline-item {
+        padding-left: 20px;
+    }
+}
+
+
+/* =================================
+   IMPROVED CURRICULUM VITAE SECTION
+================================= */
+
+.cv-box {
+    background: #f3eee7;
+    padding: 75px 30px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #e8dfd3;
+}
+
+.cv-box .eyebrow {
+    color: #a17d56;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cv-box h2 {
+    font-family: 'Playfair Display', serif;
+    color: #1c2933;
+    font-size: clamp(32px, 4vw, 44px);
+    margin: 18px 0;
+}
+
+.cv-box p:not(.eyebrow) {
+    color: #59636c;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* CV Buttons */
+.cv-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.btn-cv-view,
+.btn-cv-download {
+    display: inline-block;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-cv-view {
+    background: #203747;
+    color: #ffffff;
+    border: 1px solid #203747;
+}
+
+.btn-cv-view:hover {
+    background: #314f62;
+    border-color: #314f62;
+}
+
+.btn-cv-download {
+    background: transparent;
+    color: #203747;
+    border: 1px solid #203747;
+}
+
+.btn-cv-download:hover {
+    background: #203747;
+    color: #ffffff;
+}
+
+/* Mobile CV layout */
+@media (max-width: 480px) {
+
+    .cv-box {
+        padding: 45px 18px;
+    }
+
+    .cv-actions {
+        flex-direction: column;
+    }
+
+    .btn-cv-view,
+    .btn-cv-download {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+
+/* =================================
+   IMPROVED CURRICULUM VITAE SECTION
+================================= */
+
+.cv-box {
+    background: #f3eee7;
+    padding: 75px 30px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #e8dfd3;
+}
+
+.cv-box .eyebrow {
+    color: #a17d56;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cv-box h2 {
+    font-family: 'Playfair Display', serif;
+    color: #1c2933;
+    font-size: clamp(32px, 4vw, 44px);
+    margin: 18px 0;
+}
+
+.cv-box p:not(.eyebrow) {
+    color: #59636c;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* CV Buttons */
+.cv-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.btn-cv-view,
+.btn-cv-download {
+    display: inline-block;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-cv-view {
+    background: #203747;
+    color: #ffffff;
+    border: 1px solid #203747;
+}
+
+.btn-cv-view:hover {
+    background: #314f62;
+    border-color: #314f62;
+}
+
+.btn-cv-download {
+    background: transparent;
+    color: #203747;
+    border: 1px solid #203747;
+}
+
+.btn-cv-download:hover {
+    background: #203747;
+    color: #ffffff;
+}
+
+/* Mobile CV layout */
+@media (max-width: 480px) {
+
+    .cv-box {
+        padding: 45px 18px;
+    }
+
+    .cv-actions {
+        flex-direction: column;
+    }
+
+    .btn-cv-view,
+    .btn-cv-download {
+        width: 100%;
+        text-align: center;
+    }
+}
